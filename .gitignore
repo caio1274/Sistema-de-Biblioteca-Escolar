@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Ambiente virtual
+venv/
+.venv/
+
+# Banco de dados
+*.db
+*.sqlite
+*.sqlite3
+/biblioteca
+
+# IDE
+.idea/
+.vscode/
